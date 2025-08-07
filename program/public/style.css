@@ -1,0 +1,32 @@
+body{
+    font-family: Arial;
+    background-color: #cca81b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    background: rgb(220, 11, 11);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px #430dcc;
+    width: 300px;
+}
+
+input,textarea{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+}
+
+
+button{
+    background: #007bff;
+    color: rgb(220, 18, 119);
+    border:none;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+}
